@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "format": "json+xz",
+  "collections": [
+    {
+      "cid": 1,
+      "title": "صحيح البخاري",
+      "books": 97,
+      "rows": 7277,
+      "json_mb": 5.93,
+      "xz_mb": 0.97
+    },
+    {
+      "cid": 2,
+      "title": "صحيح مسلم",
+      "books": 56,
+      "rows": 7368,
+      "json_mb": 5.28,
+      "xz_mb": 0.8
+    },
+    {
+      "cid": 3,
+      "title": "سنن النسائي",
+      "books": 52,
+      "rows": 5768,
+      "json_mb": 3.6,
+      "xz_mb": 0.5
+    },
+    {
+      "cid": 10,
+      "title": "سنن أبي داود",
+      "books": 43,
+      "rows": 5276,
+      "json_mb": 3.66,
+      "xz_mb": 0.6
+    },
+    {
+      "cid": 30,
+      "title": "جامع الترمذي ",
+      "books": 49,
+      "rows": 4053,
+      "json_mb": 3.54,
+      "xz_mb": 0.55
+    },
+    {
+      "cid": 38,
+      "title": "سنن ابن ماجه",
+      "books": 38,
+      "rows": 4345,
+      "json_mb": 2.34,
+      "xz_mb": 0.39
+    },
+    {
+      "cid": 40,
+      "title": " موطأ مالك",
+      "books": 61,
+      "rows": 1860,
+      "json_mb": 1.53,
+      "xz_mb": 0.24
+    },
+    {
+      "cid": 50,
+      "title": "مسند أحمد",
+      "books": 27,
+      "rows": 4361,
+      "json_mb": 1.65,
+      "xz_mb": 0.22
+    },
+    {
+      "cid": 102,
+      "title": "الأربعينات",
+      "books": 3,
+      "rows": 122,
+      "json_mb": 0.08,
+      "xz_mb": 0.02
+    },
+    {
+      "cid": 110,
+      "title": "رياض الصالحين ",
+      "books": 20,
+      "rows": 1896,
+      "json_mb": 0.85,
+      "xz_mb": 0.18
+    },
+    {
+      "cid": 113,
+      "title": "مشكاة المصابيح",
+      "books": 25,
+      "rows": 4433,
+      "json_mb": 2.84,
+      "xz_mb": 0.49
+    },
+    {
+      "cid": 115,
+      "title": "الأدب المفرد",
+      "books": 57,
+      "rows": 1326,
+      "json_mb": 1.14,
+      "xz_mb": 0.18
+    },
+    {
+      "cid": 130,
+      "title": "الشمائل المحمدية",
+      "books": 57,
+      "rows": 402,
+      "json_mb": 0.34,
+      "xz_mb": 0.05
+    },
+    {
+      "cid": 200,
+      "title": "بلوغ المرام",
+      "books": 16,
+      "rows": 1767,
+      "json_mb": 0.76,
+      "xz_mb": 0.12
+    },
+    {
+      "cid": 300,
+      "title": "حصن المسلم",
+      "books": 1,
+      "rows": 268,
+      "json_mb": 0.09,
+      "xz_mb": 0.02
+    },
+    {
+      "cid": 350,
+      "title": "الجامع المختصر لفضائل الآيات والسور",
+      "books": 1,
+      "rows": 93,
+      "json_mb": 0.05,
+      "xz_mb": 0.01
+    }
+  ],
+  "totals": {
+    "json_mb": 33.67,
+    "xz_mb": 5.34,
+    "compression_ratio_pct": 15.9
+  }
+}
